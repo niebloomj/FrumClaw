@@ -10,14 +10,21 @@ FrumClaw is for frum people learning to use AI at work, especially small-busines
 
 ## Why OpenClaw?
 
-**Ready-made assistants are products you use. OpenClaw is one you can change.** If a ready-made assistant already handles the job, just use it. OpenClaw is worth setting up when you hit something those products can't do:
+**Ready-made assistants are products you use. OpenClaw is one you can change.** By ready-made assistants, we mean the ones above: Muse, Instinct, Grok Bot, Claude Duet and ChatGPT Dots. **If one of them already does what you need, use it.** It's less work. OpenClaw is worth setting up when you hit something those products can't do:
 
+- **You're not tied to one AI company.** Each ready-made assistant runs on the AI its own company chose, at that company's prices. OpenClaw works with [models from many companies](https://docs.openclaw.ai/concepts/model-providers).
+  - **Pay top dollar only where it matters.** Use a cheap model for hundreds of routine emails and the strongest one only for the few messy requests. You can [pick the model for each job](https://docs.openclaw.ai/automation/cron-jobs/payloads#param-model).
+  - **Switch when prices change.** If one company raises prices, or another releases a better or cheaper model, point OpenClaw at it. Your setup stays the same.
+  - **Your assistant's memory stays yours.** What it learns about your business (customers, rules, past decisions) is [kept in files on your own setup](https://docs.openclaw.ai/concepts/memory). With a ready-made assistant, it lives in that company's account, and if you switch, you start teaching from scratch.
 - **When something breaks, it can fix itself.** OpenClaw is [open source](https://github.com/openclaw/openclaw), so it can read its own code. If something goes wrong, ask it to find out why. It can track down the cause and send a fix to the OpenClaw team. With a ready-made assistant, you report the problem and wait.
-- **It can build what's missing.** Your packer shouldn't have to read your chats with the AI. Ask OpenClaw to [build them a page](https://docs.openclaw.ai/plugins/feature-plugins) with today's held orders and a "resolved" button, and it adds that page to itself. No new software to buy, and no copying between the AI and a spreadsheet. Check what a staff login can see before you hand it over.
+- **It can build what's missing.** Ask OpenClaw for a tool and it [adds it to itself](https://docs.openclaw.ai/plugins/feature-plugins). No new software to buy, and no copying between the AI and a spreadsheet. For example:
+  - **For you:** a page of overdue invoices, sorted by who to call first, with a button that drafts each reminder.
+  - **For you:** a morning screen with today's orders and anything waiting on your OK.
+  - **For you:** a quote calculator that uses your own price list and margins.
+  - **For your team:** a page for the packer with today's held orders and a "resolved" button, so they don't have to read your chats with the AI. Check what a staff login can see before you hand it over.
 - **It can join your WhatsApp group.** Add it to the [group your team already uses](https://docs.openclaw.ai/channels/whatsapp) and it can answer questions and post updates there. Of the assistants above, only Muse works in WhatsApp, and only as a one-on-one chat.
 - **It can reach things that aren't on the internet.** Run it on a computer in your office and it can [connect to the old inventory program](https://docs.openclaw.ai/cli/mcp/transports) or shared drive that an assistant in someone else's cloud can't see.
 - **Each person or business gets its own assistant.** [Each one has its own sign-ins, files and history](https://docs.openclaw.ai/concepts/multi-agent), so the bookkeeper's assistant can work on the books without your customer email, and Shop A's never touches Shop B's accounts. Set it up that way, then test it.
-- **You choose the AI behind it.** Ready-made assistants run on the AI their company picked. With OpenClaw you [pick the model for each job](https://docs.openclaw.ai/automation/cron-jobs/payloads#param-model), from whichever company you like: a cheap one for hundreds of routine emails, a strong one for the few messy requests.
 
 Because it's open, a setup that works for one shop can be [shared with the next](https://docs.openclaw.ai/clawhub). That's what this group is for.
 
@@ -25,6 +32,6 @@ Because it's open, a setup that works for one shop can be [shared with the next]
 
 ## Start here
 
-- **How do I try it?** Pick one read-only responsibility with sample data. Test what happens when nothing changes, when you need an alert, and when the source is unavailable. Run the same test on any ready-made assistant you're considering; if it gets it right, keep it. Use the [official setup guide](https://docs.openclaw.ai/start/getting-started), or look at [Elestio](https://elest.io/open-source/openclaw) for managed hosting. If your team already uses Kiro, [Kiro Crew](https://kiro.dev/crew/) is another option.
+- **How do I try it?** Pick one read-only responsibility with sample data. Test what happens when nothing changes, when you need an alert, and when the source is unavailable. Run the same test on any ready-made assistant you're considering; if it gets it right, keep it. Use the [official setup guide](https://docs.openclaw.ai/start/getting-started), or look at [Elestio](https://elest.io/open-source/openclaw) for managed hosting.
 - **What about Shabbos and Yom Tov?** Decide what should run or send notifications while you're offline, ask your rav where needed, and test the schedule. A weekly quiet window won't automatically account for Yom Tov.
 - **Where do I ask or share a lesson?** In the group chat; ask whoever sent you this page for an invite. Share what you tried, the plan or setup you used, and what happened. Leave out customer details and credentials.
