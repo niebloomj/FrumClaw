@@ -18,11 +18,13 @@ FrumClaw is for frum people learning to use AI at work, especially small-busines
 
 ## Why OpenClaw?
 
-Use [OpenClaw](https://openclaw.ai/) when a ready-made assistant can't follow the rules your business needs. What matters is how much control you need, not who hosts it. For example: [run a check](https://docs.openclaw.ai/automation/cron-jobs) when your own system sends an event, and alert a private channel only if there's an exception. Give the accounting agent QuickBooks access but no email, and keep the inbox agent away from the books. That requires [separate credentials and tested permissions](https://docs.openclaw.ai/concepts/multi-agent), not just separate agent names. For a different way of working, try a skill first. And if chat isn't the right interface, you can build your own: frum.finance uses a custom prioritization dashboard alongside its assistant.
+**OpenClaw is worth it when you can hand off a whole piece of work, not just get a better answer.**
 
-Model choice matters when the same job runs every day: use a cheaper model you’ve tested to sort routine messages, then save the stronger one for the few disputed invoices that take real judgment.
+Say your shop takes orders by email, but stock lives in a separate system. Every afternoon, someone checks tomorrow’s orders, chases missing items, and tells the packing team what to hold. A ready-made assistant might already do enough. But if someone still has to export stock, copy problems into a spreadsheet, and chase the team, you haven’t handed off the job.
 
-**Skip it** if nobody can own setup, permissions, and missed runs. Managed hosting can take care of backups and updates, but somebody still has to own the workflow.
+With [OpenClaw](https://openclaw.ai/), you can [connect the stock system](https://docs.openclaw.ai/cli/mcp/transports), give staff [one list of orders to fix](https://docs.openclaw.ai/plugins/feature-plugins) without giving them access to your inbox, and [alert you](https://docs.openclaw.ai/automation/cron-jobs) only when an order is still at risk at cutoff. Use a [low-cost model](https://docs.openclaw.ai/concepts/models) to sort routine emails and a stronger one for messy customer requests. If the model gets too expensive, you can switch providers without starting the workflow over.
+
+**The payoff:** fewer missed orders and no one copying the same information between apps every day. It’s worth the setup only if that saves more than it costs to build and maintain. Managed hosting can run OpenClaw for you; someone still has to own the workflow.
 
 [Compare the options by what they can do for your business](docs/assistant-comparison.md).
 
