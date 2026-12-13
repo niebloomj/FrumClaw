@@ -1,6 +1,6 @@
 # FrumClaw
 
-FrumClaw is for frum people learning to use AI at work, especially small-business owners and non-engineers. This is the group's guide to getting started and sharing what works.
+FrumClaw is for frum people learning to use AI, especially small-business owners and non-engineers. This is the group's guide to getting started and sharing what works.
 
 Listen to [The OpenClaw Podcast](https://pocketcasts.com/podcast/the-openclaw-podcast/0ff550b0-6ed4-013f-6ed7-0ed4f3033223) to hear how others use OpenClaw.
 
@@ -8,7 +8,7 @@ Listen to [The OpenClaw Podcast](https://pocketcasts.com/podcast/the-openclaw-po
 
 **“Reconcile this month's invoices” is a task. “Keep tabs on unpaid invoices and flag exceptions before I have to ask” is a responsibility.** A task can take hours and run after you close your laptop: [ChatGPT Work](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) and [Claude Cowork](https://claude.com/product/cowork) already do that. [ChatGPT scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) can also react to supported app events, and [Cowork can run on a schedule](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork). If plain chat answers your questions, or one of those features covers the job, stop there.
 
-## Read-made agents
+## Ready-made agents
 
 **Always-on is about who has to notice, not how long the work takes.** You give the assistant a standing responsibility. It checks what changed, carries context forward, and comes to you when something needs your judgment. Ready-made assistants such as [Muse](https://muse.ai/), [Instinct](https://instinct.com/), [Grok Bot](https://docs.grok.com/grok-bot/overview), [Claude Duet](https://claude.com/resources/articles/claude-duet) and [ChatGPT Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) can do this. Try the one that already works with your apps, and see whether it catches what you'd want caught.
 
