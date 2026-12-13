@@ -18,13 +18,30 @@ FrumClaw is for frum people learning to use AI at work, especially small-busines
 
 ## Why OpenClaw?
 
-**Pick OpenClaw when you need to change how the assistant works, not just what you ask it to do.** Say your shop takes orders by email, but stock lives in a separate system. A daily summary is useful. But if someone still exports stock, copies exceptions into a spreadsheet, and chases the packing team, they’re still doing the handoff.
+**Most assistants are products you use. OpenClaw is one you can build on.** If a ready-made assistant already handles the job, use it. OpenClaw is worth setting up when the job needs something a product won't let you change.
 
-- **Give the team a screen they can work from.** Instead of a report in your chat, build an [order-exceptions page inside OpenClaw](https://docs.openclaw.ai/plugins/feature-plugins). The packer sees what to hold and marks it resolved; the owner gets an alert only if an order is still at risk at cutoff. You build and test which records and actions staff can access. [Muse can already make interactive dashboards](https://muse.ai/blog/how-we-designed-muse). The difference is a screen you build into the assistant’s workspace with your own buttons, business rules, and access controls—not just a dashboard the assistant makes for you.
-- **Change the model or the company supplying it.** The [model](https://docs.openclaw.ai/concepts/models) does the thinking; the [provider](https://docs.openclaw.ai/concepts/model-providers) is how you get access to it. Use a cheaper model you’ve tested for routine order emails and a stronger one for messy requests. Configure a [backup provider](https://docs.openclaw.ai/concepts/model-failover) so a provider outage doesn’t have to stop the daily check. If prices change, test another provider without rebuilding the packing screen or reconnecting the stock system. [Grok Bot explicitly picks the model for you](https://docs.grok.com/grok-bot/faq); Muse and Instinct don’t document comparable controls for bringing your own provider or setting a fallback.
-- **Change how the work gets done.** The [harness](https://docs.openclaw.ai/concepts/agent-runtimes) is the software around the model that runs the job and handles its tools. The shop can keep its daily check on OpenClaw and have a developer use [Codex or Claude Code](https://docs.openclaw.ai/tools/acp-agents) through OpenClaw to fix and test the stock connector. That’s a different way to run a job, not a different model. Supported combinations, tools, and permissions vary; test the job you plan to move. [Meta documents its own harness for Muse](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse), not a setting to swap in yours.
+**It fits how your business works**
 
-[Instinct](https://instinct.com/) is a good fit if what you need is someone to call a supplier and text you back. [Muse](https://muse.ai/business) may already cover the daily check: it supports scheduled work and [custom connectors](https://platform.muse.ai/docs). Don’t switch just because OpenClaw can do those jobs too. Switch when a specific control removes a handoff or keeps a critical job running—and that’s worth paying someone to set up, test, and maintain it. Managed hosting can run OpenClaw for you; it doesn’t take ownership of the workflow.
+- **It reaches the systems you actually use.** Maybe your stock lives in an old inventory program that no assistant connects to. [OpenClaw can connect to it](https://docs.openclaw.ai/cli/mcp/transports), even if it's only reachable on the office network.
+- **It works in the chats your team already uses.** Staff can message it on [WhatsApp, Telegram, Slack, iMessage or text message](https://docs.openclaw.ai/channels). Nobody has to learn a new app.
+- **It runs on your clock.** [You set exactly when it checks](https://docs.openclaw.ai/automation/cron-jobs/schedules): orders at 2:00 and again at cutoff, Sunday through Friday, in your time zone.
+
+**It fits your team**
+
+- **The person who needs to act gets a screen, not a forwarded message.** The packer opens [a page built for the job](https://docs.openclaw.ai/plugins/feature-plugins), sees today's held orders, and marks each one resolved. Check what a staff login can see before you hand it over.
+- **Each person or business gets its own assistant.** [Each one has its own sign-ins, files and history](https://docs.openclaw.ai/concepts/multi-agent), so the bookkeeper's assistant can work on the books without your customer email, and Shop A's never touches Shop B's accounts. Set it up that way, then test it.
+- **Your rules are written down, not repeated.** "Don't promise delivery before Thursday." "Orders over $500 need my OK." Rules live in [plain files it reads at the start of every conversation](https://docs.openclaw.ai/concepts/agent-workspace), and you can change them anytime.
+
+**You stay in control**
+
+- **You decide what it can touch.** [Turn tools on or off for each assistant](https://docs.openclaw.ai/gateway/config-tools/tool-policy): it can read orders while the tool that emails customers stays off. For anything that must never happen, switch the tool off; don't rely on a written rule.
+- **You pay for brains only where they matter.** [Give each job its own model](https://docs.openclaw.ai/automation/cron-jobs/payloads#param-model): a cheap one for hundreds of routine emails, a strong one for the few messy requests.
+- **One company's outage doesn't stop your day.** [Add a backup provider](https://docs.openclaw.ai/concepts/model-failover) so the morning check still runs.
+- **You're not locked in.** It's [open source](https://github.com/openclaw/openclaw/blob/main/LICENSE), so you can switch models or move to different hosting and take your setup with you.
+
+Because it's open, a setup that works for one shop can be [shared with the next](https://docs.openclaw.ai/clawhub). That's what this group is for.
+
+**The catch:** someone has to set it up and keep it running. [Managed hosting](https://elest.io/open-source/openclaw) runs the server, not the workflow. It's worth it when the handoffs it removes cost you more than that.
 
 [Compare the options by what they can do for your business](docs/assistant-comparison.md).
 
