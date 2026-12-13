@@ -12,8 +12,6 @@ Listen to [The OpenClaw Podcast](https://pocketcasts.com/podcast/the-openclaw-po
 
 **Always-on is about who has to notice, not how long the work takes.** You give the assistant a standing responsibility. It checks what changed, carries context forward, and comes to you when something needs your judgment. Ready-made assistants such as [Muse](https://muse.ai/), [Instinct](https://instinct.com/), [Grok Bot](https://docs.grok.com/grok-bot/overview), [Claude Duet](https://claude.com/resources/articles/claude-duet) and [ChatGPT Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) can do this. Try the one that already works with your apps, and see whether it catches what you'd want caught.
 
-**What about research?** [Claude Duet](https://claude.com/product/claude-duet) explicitly documents deep research. [ChatGPT Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) documents background research, but not ChatGPT's dedicated Deep Research report workflow inside Dots. [Grok Bot can browse](https://docs.grok.com/grok-bot/computer-and-apps) and has a [marketplace example for sourced fact-checks](https://grok.com/marketplace/bots/researchy), not built-in DeepSearch. [Muse](https://muse.ai/blog/how-we-designed-muse) documents web browsing and working with documents; [Instinct](https://instinct.com/privacy-policy) documents browsing and travel research. Neither of those sources describes a dedicated cited research workflow, which doesn't mean the products lack one.
-
 If the reasons below are not real unlocks for you or your business, seriously, stick with something simple like Muse or GrokBot. It's not worth it.
 
 ## Why OpenClaw?
