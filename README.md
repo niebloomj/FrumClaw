@@ -43,10 +43,8 @@ Because it's open, a setup that works for one shop can be [shared with the next]
 
 **The catch:** someone has to set it up and keep it running. [Managed hosting](https://elest.io/open-source/openclaw) runs the server, not the workflow. It's worth it when the handoffs it removes cost you more than that.
 
-[Compare the options by what they can do for your business](docs/assistant-comparison.md).
-
 ## Start here
 
-- **How do I try it?** Pick one read-only responsibility with sample data. Test what happens when nothing changes, when you need an alert, and when the source is unavailable. Use the [official setup guide](https://docs.openclaw.ai/start/getting-started), or look at [Elestio](https://elest.io/open-source/openclaw) for managed hosting. If your team already uses Kiro, [Kiro Crew](https://kiro.dev/crew/) is another option.
+- **How do I try it?** Pick one read-only responsibility with sample data. Test what happens when nothing changes, when you need an alert, and when the source is unavailable. Run the same test on any ready-made assistant you're considering; if it gets it right, keep it. Use the [official setup guide](https://docs.openclaw.ai/start/getting-started), or look at [Elestio](https://elest.io/open-source/openclaw) for managed hosting. If your team already uses Kiro, [Kiro Crew](https://kiro.dev/crew/) is another option.
 - **What about Shabbos and Yom Tov?** Decide what should run or send notifications while you're offline, ask your rav where needed, and test the schedule. A weekly quiet window won't automatically account for Yom Tov.
 - **Where do I ask or share a lesson?** In the group chat; ask whoever sent you this page for an invite. Share what you tried, the plan or setup you used, and what happened. Leave out customer details and credentials.
