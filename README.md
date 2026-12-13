@@ -12,6 +12,8 @@ Listen to [The OpenClaw Podcast](https://pocketcasts.com/podcast/the-openclaw-po
 
 **Always-on is about who has to notice, not how long the work takes.** You give the assistant a standing responsibility. It checks what changed, carries context forward, and comes to you when something needs your judgment. Ready-made assistants such as [Muse](https://muse.ai/), [Instinct](https://instinct.com/), [Grok Bot](https://docs.grok.com/grok-bot/overview), [Claude Duet](https://claude.com/resources/articles/claude-duet) and [ChatGPT Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) can do this. Try the one that already works with your apps, and see whether it catches what you'd want caught.
 
+If the reasons below are not real unlocks for you or your business, seriously, stick with something simple like Muse or GrokBot. It's not worth it.
+
 ## Why OpenClaw?
 
 **Ready-made assistants are products you use. OpenClaw is one you can change.** **If one of them already does what you need, use it.** It's less work. OpenClaw is worth setting up when you hit something those products can't do:
