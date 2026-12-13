@@ -1,29 +1,30 @@
 # FrumClaw
 
-FrumClaw is for frum people learning to use AI at work, especially small-business owners and non-engineers. This is the group's guide to getting started and sharing what works.
+A community guide for frum people learning to use AI at work, especially small-business owners and people who don't write code. Start with the simplest tool that does the job.
 
-## A task or a responsibility?
+## Start with the job, not the tool
 
-**“Reconcile this month's invoices” is a task. “Keep tabs on unpaid invoices and flag exceptions before I have to ask” is a responsibility.** A task can take hours and run after you close your laptop: [ChatGPT Work](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) and [Claude Cowork](https://claude.com/product/cowork) already do that. [ChatGPT scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) can also react to supported app events, and [Cowork can run on a schedule](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork). If plain chat answers your questions, or one of those features covers the job, stop there.
+- **You need an answer or a draft:** Start with ordinary chat.
+- **You want to hand off a project or a recurring responsibility:** Try a ready-made assistant. “Reconcile this month's invoices” is a project. “Tell me when an invoice is overdue and the customer hasn't replied” is a standing responsibility. ChatGPT Work and Claude can run long jobs in the background, and several assistants can notice changes and follow up without a new prompt.
+- **You need the assistant to follow rules the product won't let you set:** That's when to look at OpenClaw. The distinction is **what you can configure, not who hosts it**. Run OpenClaw yourself or use [managed hosting such as Elestio](https://elest.io/open-source/openclaw), which advertises installation, backups, monitoring, and updates. You still decide which accounts, tools, and actions the assistant gets.
 
-**Always-on is about who has to notice, not how long the work takes.** You give the assistant a standing responsibility. It checks what changed, carries context forward, and comes to you when something needs your judgment. Hosted options differ in how they do that:
+## What makes OpenClaw worth the setup?
 
-- **[Muse](https://muse.ai/):** A personal assistant you can reach in WhatsApp. It learns what matters to you, suggests next steps on ongoing goals, and can act across connected apps and its own cloud browser. Meta's [free plan is capped](https://www.meta.com/help/subscriptions/1021145227643680/); check the allowance and permissions for the apps you need.
-- **[Instinct](https://instinct.com/):** A personal logistics assistant you can text or call. It can call businesses for you and follow up when plans change—for example, flag a flight delay and reschedule your airport ride. Its [terms](https://instinct.com/terms#actions-and-user-oversight) leave you responsible for actions it takes on your behalf, so verify bookings and charges before relying on them.
-- **[Grok Bot](https://docs.grok.com/grok-bot/faq):** Specialists that can hand off work to each other and turn a demonstrated browser workflow into a reusable skill where that feature is available. Personal bots on one account share files and browser logins; separate bot names don't isolate access. You can't choose the model.
-- **[Claude Duet](https://claude.com/resources/articles/claude-duet):** A chief-of-staff style assistant: it reads across connected work apps, sends a morning brief, prepares for meetings, and surfaces decisions you might miss. Its background checks normally run every few hours and count against your Claude allowance.
-- **[ChatGPT Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot):** Proactive follow-through inside the ChatGPT setup you already use. A dot can spot changes in connected apps and hand bigger jobs to Work or Codex. On Plus, hitting the daily work cap can stop it starting new tasks even while chat still works; delegated work uses the relevant allowance.
+Imagine your business has two company inboxes, a private order system, and a bookkeeper who should see overdue invoices but not your email. You want a private alert only when an order needs a decision, plus a page where staff can review exceptions without digging through a chat.
 
-**If a hosted tool covers your actual workflow, permissions, and usage at a price that works, keep it.**
+With OpenClaw, you can put those requirements together on one installation:
 
-## Why OpenClaw?
+- **Keep sign-ins and jobs separate.** Give the inbox and accounting agents different credentials and tools. Route messages for different channel accounts or conversations to the right agent. Don't assume that a second agent name separates access: configure and test what each agent can actually see.
+- **Connect your own systems.** MCP is a standard way to give an assistant tools. OpenClaw can use a remote MCP server or launch a local MCP program where its runtime runs. If you deploy it inside a private network, it can reach tools on that network without needing a vendor tunnel. “Local” means local to that runtime—not automatically your laptop if your Gateway is in the cloud.
+- **Choose the model and provider.** Use a lower-cost model for routine checks and a stronger model for harder work. Pick models per agent or session and configure fallbacks, including across providers where supported. You can also connect a model you run yourself.
+- **Build the interface around the work.** An interactive card inside chat is useful, but sometimes people need a page they can return to. OpenClaw plugins can add their own pages, panels, dashboard widgets, and actions. For example, frum.finance uses a custom prioritization dashboard alongside its assistant.
 
-Use [OpenClaw](https://openclaw.ai/) when a hosted tool can't enforce your rules. For example: [run a check](https://docs.openclaw.ai/automation/cron-jobs) when your own system sends an event, and alert a private channel only if there's an exception. Give the accounting agent QuickBooks access but no email, and keep the inbox agent away from the books. That requires [separate credentials and tested permissions](https://docs.openclaw.ai/concepts/multi-agent), not just separate agent names. For a different way of working, try a skill first. And if chat isn't the right interface, you can build your own: frum.finance uses a custom prioritization dashboard alongside its assistant.
+**None of this makes OpenClaw automatically safer or cheaper.** Sandboxing is off by default; scope the credentials and test what each agent can and cannot do before connecting real accounts. Hosting, model usage, and maintenance can cost money. If a simpler assistant handles your exact workflow under the right permissions, use it.
 
-**Skip it** if nobody can own hosting, updates, permissions, and missed runs. Self-hosting doesn't make model usage free or keep data local by itself.
+[See the product-by-product comparison: sign-ins, private integrations, models, and custom screens →](docs/assistant-comparison.md)
 
-## Start here
+## Try one small responsibility
 
-- **How do I try it?** Pick one read-only responsibility with sample data. Test what happens when nothing changes, when you need an alert, and when the source is unavailable. Use the [official setup guide](https://docs.openclaw.ai/start/getting-started), or look at [Elestio](https://elest.io/open-source/openclaw) for managed hosting. If your team already uses Kiro, [Kiro Crew](https://kiro.dev/crew/) is another option.
-- **What about Shabbos and Yom Tov?** Decide what should run or send notifications while you're offline, ask your rav where needed, and test the schedule. A weekly quiet window won't automatically account for Yom Tov.
-- **Where do I ask or share a lesson?** In the group chat; ask whoever sent you this page for an invite. Share what you tried, the plan or setup you used, and what happened. Leave out customer details and credentials.
+- Start read-only with sample data. Test what happens when nothing changes, when an exception needs attention, when the wrong account is requested, and when a connection fails. [OpenClaw setup guide](https://docs.openclaw.ai/start/getting-started)
+- **Shabbos and Yom Tov:** Decide what should run or send notifications while you're offline, ask your rav where needed, and test it. A weekly quiet window doesn't automatically cover Yom Tov.
+- **Questions and lessons:** Ask in the group chat (ask whoever sent you this page for an invite). Tell us what you tried, which setup you used, and what happened. Leave out customer details and credentials.
