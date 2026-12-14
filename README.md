@@ -31,7 +31,8 @@ If the reasons below are not real unlocks for you or your business, seriously, s
   - **For you:** a morning screen with today's orders and anything waiting on your OK.
   - **For you:** a quote calculator that uses your own price list and margins.
   - **For your team:** a page for the packer with today's held orders and a "resolved" button, so they don't have to read your chats with the AI. Check what a staff login can see before you hand it over.
-- **It can join your WhatsApp group.** Add it to the [group your team already uses](https://docs.openclaw.ai/channels/whatsapp) and it can answer questions and post updates there or just keep track of context.
+- **It can join your WhatsApp group.** Add it to the [group your team already uses](https://docs.openclaw.ai/channels/whatsapp) and it can answer questions and post updates there or just keep track of context. Of the five ready-made assistants above, [Muse](https://muse.ai/#:~:text=directly%20in%20WhatsApp) and [Instinct](https://instinct.com/status#:~:text=WhatsApp) also offer WhatsApp chat. For a team, the key question is whether you can choose [which groups and senders the agent listens to](https://docs.openclaw.ai/channels/whatsapp#:~:text=Group%20membership%20allowlist). OpenClaw lets you do both and [requires a mention by default](https://docs.openclaw.ai/channels/whatsapp#:~:text=Group%20replies%20require%20a%20mention). We haven't verified equivalent WhatsApp group controls for Muse or Instinct.
+- **It can reach things that aren't on the internet.** If your inventory program or shared drive is only accessible in the office, you can [pair an office computer](https://docs.openclaw.ai/help/faq/remote-gateways-and-nodes#:~:text=Pair%20your%20computer%20as%20a%20node) with your hosted OpenClaw. Limit what it can run there. The office computer needs to be online for those jobs.
 - **Give each agent only the tools it needs.** Your main assistant can read an invoice report without permission to run commands. It can ask a designated sub-agent to calculate totals in a container without access to email. Configure [tool permissions per agent](https://docs.openclaw.ai/tools/multi-agent-sandbox-tools) and [sandboxing](https://docs.openclaw.ai/gateway/sandboxing/modes-scope-and-backend), which is off by default. Check that your host supports this and test both agents.
 - **Keep accounts separate.** Give the bookkeeper's assistant [its own sign-ins, files and history](https://docs.openclaw.ai/concepts/multi-agent). For businesses that shouldn't share access, use [separate gateways and credentials](https://docs.openclaw.ai/gateway/security).
 
@@ -40,6 +41,13 @@ Because it's open, a setup that works for one shop can be [shared with the next]
 There is even a store for downloadable agent [templates](https://clawhub.ai/templates)
 
 **We recommend [managed cloud hosting](https://elest.io/open-source/openclaw).** OpenClaw can keep checking on things while your laptop is closed, without access to your everyday computer. The host maintains the server. You decide what OpenClaw can access.
+
+## What if I write code?
+
+- **Pick up a coding session from chat.** [Connect Codex or Claude Code](https://docs.openclaw.ai/tools/acp-agents#:~:text=Bind%20or%20control%20Codex) and ask it to reproduce a bug, add a failing test and propose a fix. You can steer the work from the same conversation.
+- **Work on two changes at once.** Give one session a bug fix and another a new feature. [Managed Git worktrees](https://docs.openclaw.ai/concepts/managed-worktrees) give each task its own branch and copy of the code, so the two sessions can edit the same file independently.
+- **Catch up on a pull request.** Send a [public GitHub PR link](https://docs.openclaw.ai/plugins/github#:~:text=Give%20the%20agent%20a%20public%20GitHub%20issue) and ask which checks failed, what reviewers asked for and which files changed. Ask it to flag anything it couldn't read.
+- **Keep an eye on a fix.** [Schedule a check](https://docs.openclaw.ai/automation/cron-jobs) on that PR and ask for a message when the failing test passes or a new review comes in. Keep publishing and merging in your hands.
 
 ## Start here
 
