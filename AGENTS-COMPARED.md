@@ -1,43 +1,60 @@
 | Product features · Dec 14, 2026<br>✓ Supported · ✗ No standard option in published offering · ? Unverified · N/A Not applicable<br>Official options only. Plans and hosts vary. | Muse | Instinct | Grok Bot | Claude Duet | ChatGPT Dots | OpenClaw | Hermes Agent |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hosted environment | [Dedicated cloud computer][mu-1] | [Provider service][it-2] | [Shared by your Bots][gc-3] | [Cloud computer][da-4] | [Cloud computer][product4-5] | [Hostinger Docker][host-6] | [Hermes Cloud instance][hc-7] |
-| Self-host the assistant | ✗ | ✗ | ✗ | ✗ | ✗ | [✓ Docker][doc-8] | [✓ VPS][product6-9] |
-| Choose an external model provider | ✗ | ✗ | [✗][gs-10] | ✗ | ✗ | [✓][models-11] | [✓][product6-12] |
+| **Hosted service** | [Dedicated cloud computer][mu-1] | [Provider service][it-2] | [Shared by your Bots][gc-3] | [Cloud computer][da-4] | [Cloud computer][product4-5] | [Hostinger managed plan][host-6], [Elestio](https://elest.io/open-source/openclaw#:~:text=fully%20managed%20instance) | [Hermes Cloud instance][hc-7] |
+| Self-host the assistant | ✗ | ✗ | ✗ | ✗ | ✗ | [Native install](https://docs.openclaw.ai/install), [VPS](https://docs.openclaw.ai/vps), [Docker][doc-8], [Podman](https://docs.openclaw.ai/install/podman), [Kubernetes](https://docs.openclaw.ai/install/kubernetes) and more below | [Native install](https://hermesagent.com/docs/getting-started/platform-support), [VPS][product6-9], [Docker](https://hermesagent.com/docs/user-guide/docker), [Nix](https://hermesagent.com/docs/getting-started/nix-setup) |
+| Choose an external model provider | ✗ | ✗ | [✗][gs-10] | ✗ | ✗ | [Provider plugins](https://docs.openclaw.ai/concepts/model-providers#:~:text=Official%20provider%20plugins) | [Cloud and local providers](https://hermesagent.com/docs/integrations/providers#:~:text=self%2Dhosted%20endpoints) |
 | OpenRouter as the assistant’s model provider | ✗ | ✗ | [✗][gs-10] | ✗ | ✗ | [✓][router-13] | [✓][product6-14] |
-| Model selection controls | ? | ? | [✗][gs-10] | [✗ Pro and Team Standard, selectable on Max and Ultra][da-15] | ? | [Per job][job-16] | [Per agent][ha-17] |
-| Published chat options | [App and WhatsApp][product0-18] | [Calls and messaging][product1-19] | [Apps, X and Slack][gf-20] | [Apps and web][da-21] | [iMessage and RCS in limited beta][product4-22] | [Channel plugins][occh-23] | [Messaging gateway][product6-24] |
+| Use a self-hosted model endpoint | ✗ | ✗ | ✗ | ✗ | ✗ | [Local Ollama](https://docs.openclaw.ai/providers/ollama#:~:text=local%20models%20only) | [Ollama and vLLM](https://hermesagent.com/docs/integrations/providers#:~:text=Ollama%20and%20vLLM) |
+| Model selection controls | ? | ? | [✗][gs-10] | [✗ Pro and Team Standard, selectable on Max and Ultra][da-15] | ? | [Per job][job-16] | [Per agent][ha-17] or [per job](https://hermesagent.com/docs/user-guide/features/cron#:~:text=Per%2Djob%20pin) |
+| **Chat and integrations** | [App and WhatsApp][product0-18] | [Calls and messaging][product1-19] | [Apps, X and Slack][gf-20] | [Apps and web][da-21] | [Limited iMessage/RCS beta][product4-22], [no SMS](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#:~:text=SMS%20isn%E2%80%99t%20supported) | [Core and plugin channels](https://docs.openclaw.ai/concepts/features#:~:text=Official%20plugin%20channels) | [20+ platforms](https://hermesagent.com/docs#:~:text=platforms%20from%20one%20gateway) |
 | WhatsApp chat | [✓][product0-25] | [✓][is-26] | ✗ | ✗ | ✗ | [✓][occh-27] | [✓][product6-28] |
-| WhatsApp group access controls | ? | ? | N/A | N/A | N/A | [Group allowlist][wa-29] | [Group policy][hw-30] |
+| WhatsApp group access controls | ? | ? | N/A | N/A | N/A | [Group allowlist][wa-29], [sender rules](https://docs.openclaw.ai/channels/whatsapp#:~:text=Group%20sender%20policy), [mention by default](https://docs.openclaw.ai/channels/whatsapp#:~:text=Group%20replies%20require%20a%20mention) | [Group policy](https://hermesagent.com/docs/user-guide/messaging/whatsapp#:~:text=Groups%20are%20gated), [optional mention](https://hermesagent.com/docs/user-guide/messaging/whatsapp#:~:text=answers%20every%20admitted%20group%20message) |
 | Telegram chat | ✗ | [✓][product1-31] | ✗ | ✗ | ✗ | [✓][occh-32] | [✓][product6-33] |
 | Signal chat | ✗ | [✓][product1-34] | ✗ | ✗ | ✗ | [Plugin][occh-35] | [✓][product6-36] |
-| Slack connection | ? | ? | [Bot in Slack][product2-37] | [Limited][da-38] | [Connect on desktop][product4-39] | [Channel][occh-40] | [Gateway][product6-41] |
+| Slack connection | [Business connector](https://muse.ai/business#:~:text=Shopify%2C%20Slack) | ? | [Bot in Slack][product2-37] | [Limited][da-38] | [Connect on desktop][product4-39] | [Channel][occh-40] | [Gateway][product6-41] |
+| Additional documented integrations | [QuickBooks, Shopify, Stripe, HubSpot](https://muse.ai/business#:~:text=Intuit%20QuickBooks%2C%20Klaviyo) | [Google Workspace](https://instinct.com/privacy-policy#:~:text=information%20collected%20from%20Google%20Workspace) | [Team Bots in Microsoft Teams](https://docs.grok.com/grok-bot/teams-and-enterprises#:~:text=join%20Microsoft%20Teams) | [QuickBooks, HubSpot, Docusign, Calendly](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#:~:text=QuickBooks%2C%20HubSpot) | [1Password on eligible plans](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#:~:text=offers%201Password) | [Discord, Matrix, Teams, Google Chat](https://docs.openclaw.ai/concepts/features#:~:text=Matrix%2C%20Mattermost%2C%20Microsoft%20Teams) | [Discord, Matrix, Teams, Google Chat](https://hermesagent.com/docs#:~:text=Microsoft%20Teams%2C%20Google%20Chat) |
 | Voice interaction | [Voice mode][product0-42] | [Calls][product1-19] | [Voice notes][product2-43] | [Voice input][da-44] | ? | [Call plugin][call-45] | [Voice mode][hv-46] |
 | Email integration | [Connected email][product0-47] | [Connected email][product1-48] | [Gmail triggers][gr-49] | [Gmail][da-50] | [Personal inbox][product4-51] | [IMAP reader][audit-52] | [Email channel][product6-53] |
 | Calendar integration | [Connected calendar][product0-47] | [Device calendars][ip-54] | [Google Calendar][gb-55] | [Google Calendar][da-56] | [Daily checks][product4-57] | [Google Calendar via Codex plugin][oca-58] | [Google Calendar][hea-59] |
 | Browser use | [VM browser][product0-60] | [Web interactions][ip-61] | [Cloud browser][product2-62] | [Dedicated VM][ds-63] | [Cloud browser][product4-64] | [Dedicated profile][ocbro-65] | [Chromium][hbr-66] |
 | Manual browser intervention | [✓][product0-67] | ? | [✓][gb-68] | [✓][ds-69] | [✓][product4-70] | [Browser handoff][ocbro-71] | [Visible window][hbr-72] |
-| Local computer access | ? | ? | [Desktop commands with permission][gf-73] | [Mac apps and approved folders][da-74] | [Off by default][product4-75] | [Signed-in Chrome option][ocbro-76] | [Local terminal][product6-77] |
-| Scheduled tasks | [Business schedules][mb-78] | ? | [5 min minimum][gr-79] | [Scheduled tasks][da-80] | [Recurring checks][product4-81] | [Automations][cron-82] | [Cron][hct-83] |
-| Inbound webhook triggers | ? | ? | [✓][gr-84] | ? | ? | [✓][oche-85] | [✓][hmcp-86] |
+| Local computer access | ? | ? | [Desktop commands with permission][gf-73] | [Mac apps and approved folders][da-74] | [Off by default][product4-75] | [Paired computer](https://docs.openclaw.ai/help/faq/remote-gateways-and-nodes#:~:text=Pair%20your%20computer%20as%20a%20node), [Chrome profile][ocbro-76] | [Local terminal][product6-77] |
+| **Scheduled tasks** | [Business schedules][mb-78] | ? | [5 min minimum][gr-79] | [Scheduled tasks][da-80] | [Recurring checks][product4-81] | [Automations][cron-82] | [Cron][hct-83] |
+| Inbound webhook triggers | ? | ? | [✓][gr-84] | ? | ? | [HTTP webhooks](https://docs.openclaw.ai/automation/hooks#:~:text=through%20an%20HTTP%20request) | [✓][hmcp-86] |
 | Background updates | [Suggestions][product0-87] | [Flight alerts][product1-88] | [Scheduled routines][product2-89] | [Morning brief][product3-90] | [Proactive research][product4-91] | [Scheduled monitoring][heart-92] | [Scheduled delivery][hct-93] |
 | Conversation memory | [Learns from chats][product0-94] | ? | [Preferences][product2-95] | [Claude memory][da-96] | [ChatGPT memory][product4-97] | [Markdown files][mem-98] | [Session recall][product6-99] |
 | Reusable skills | [Uses skills][mu-100] | ? | [Learns from demos][product2-101] | [Claude skills][da-102] | [Local skills with access][product4-103] | [Markdown instructions][skills-104] | [Creates skills][product6-105] |
 | Connect MCP servers | ? | ? | [✓][gmc-106] | ? | ? | [✓][om-107] | [✓][product6-108] |
-| Delegation or handoff | [Sub-agents][mu-109] | ? | [Bot handoffs][gf-110] | [Claude Code sessions][da-111] | [Codex tasks][product4-112] | [Sub-agents][sub-113] | [Sub-agents][hd-114] |
+| **Delegation and coding** | [Sub-agents][mu-109] | ? | [Bot handoffs][gf-110] | [Claude Code sessions][da-111] | [Codex tasks][product4-112] | [Sub-agents][sub-113], [Codex](https://docs.openclaw.ai/tools/acp-agents#:~:text=Bind%20or%20control%20Codex), [Claude Code and Gemini CLI](https://docs.openclaw.ai/tools/acp-agents#:~:text=Run%20Claude%20Code%2C%20Gemini%20CLI) | [Sub-agents][hd-114], [Codex](https://hermesagent.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-codex), [Claude Code](https://hermesagent.com/docs/user-guide/skills/bundled/autonomous-ai-agents/autonomous-ai-agents-claude-code) |
+| Documented development workflows | [Custom API connectors](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse#:~:text=write%20its%20own%20custom%20connectors) | ? | [Trigger on PR or CI events](https://docs.grok.com/grok-bot/routine-triggers#:~:text=CI%20passes%20or%20fails) | [Start Claude Code sessions](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#:~:text=start%20a%20Claude%20Code%20session) | [Write and test code](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#:~:text=write%20code%2C%20and%20test%20it) | [Read public PRs and checks](https://docs.openclaw.ai/plugins/github#:~:text=file%20changes%2C%20and%20pull%20request%20checks), [managed Git worktrees](https://docs.openclaw.ai/concepts/managed-worktrees#:~:text=own%20git%20branch%20and%20checkout) | [Webhook PR reviews](https://hermesagent.com/docs/guides/webhook-github-pr-review#:~:text=When%20a%20PR%20is%20opened), [Git worktrees](https://hermesagent.com/docs/user-guide/git-worktrees#:~:text=each%20agent%20its%20own%20checkout) |
 | Tool permissions by named agent | ? | ? | ? | ? | ? | [Allow and deny lists][tools-115] | [Individual toolsets][ha-116] |
 | Spawned worker tool policy | ? | ? | ? | ? | ? | [Target or parent policy plus restrictions][child-117] | [Inherits parent tools][hd-118] |
 | Worker isolation | ? | ? | [Shared files and logins][gf-119] | ? | [Codex cloud environment][product4-120] | [Agent sandbox off by default][ocu-121] | [Separate terminal sessions][hd-122] |
-| Select the runtime’s command backend | ✗ | ✗ | ✗ | ✗ | ✗ | [Docker, SSH and others][ocu-123] | [Docker, SSH, Modal and others][product6-124] |
-| Command approval controls | ? | ? | [Auto Review][ga-125] | ? | ? | [Host approvals with exceptions][ocap-126] | [Backend dependent][hp-127] |
-| Approval controls | [Email and purchases][product0-128] | [Purchases][product1-129] | [Ask first rules][ga-130] | [Sensitive actions, schedule exceptions][product3-131] | [Custom rules][dp-132] | [WhatsApp approvals][wa-133] | [Child command approvals][hd-134] |
+| **Choose a command backend** | ✗ | ✗ | ✗ | ✗ | ✗ | [Docker, SSH and others][ocu-123] | [Docker, SSH, Modal and others][product6-124] |
+| Command approval controls | ? | ? | [Auto Review][ga-125] | ? | ? | [Host policy][ocap-126], [directory-specific approvals](https://docs.openclaw.ai/tools/exec-approvals#:~:text=same%20command%20only%20in%20that%20directory) | [Backend dependent][hp-127] |
+| Approval controls | [Email and purchases][product0-128], [scoped grants](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse#:~:text=session%2Dscoped%2C%20task%2Dscoped) | [Purchases][product1-129] | [Ask first rules][ga-130], [saved exceptions](https://docs.grok.com/grok-bot/approvals-security-and-privacy#:~:text=saves%20an%20Allow%20rule) | [Sensitive actions, schedule exceptions][product3-131] | [Custom rules][dp-132], [preapprovals](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs#:~:text=approve%20in%20advance) | [WhatsApp approvals][wa-133] | [Child command approvals][hd-134] |
 | App or tool permissions | [Per connector][ms-135] | [Revoke access][product1-136] | [Revoke connectors][ga-137] | [Disconnect apps][ds-138] | [Plugin settings][dp-139] | [Agent tool rules][tools-140] | [Agent toolsets][ha-116] |
-| Activity history | [Audit trail][product0-141] | ? | [Synced conversations][gf-142] | [Task list][ds-143] | [Scheduled activity][product4-144] | [Metadata ledger][oaud-145] | [Session search][hmm-146] |
-| Credential handling | [VM credential service][mu-147] | [User-supplied credentials][ip-148] | [Vault and secure forms][ga-149] | [Token proxy][ds-150] | [1Password on eligible plans][product4-151] | [Secret references][osec-152] | [Optional isolated login copy][hcre-153] |
+| Activity history | [Audit trail][product0-141] | [Conversation history](https://instinct.com/privacy-policy#:~:text=conversation%20history%20with%20Instinct) | [Synced conversations][gf-142], [team audit and action logs](https://docs.grok.com/grok-bot/security/logging-and-audit#:~:text=Action%20Recording%20shows) | [Task list][ds-143] | [Scheduled activity][product4-144] | [Metadata ledger][oaud-145] | [Session search][hmm-146] |
+| Credential handling | [VM credential service][mu-147] | [User-supplied credentials][ip-148] | [Vault and secure forms][ga-149] | [Proxy outside the work VM](https://claude.com/resources/articles/claude-duet-safety-privacy-and-security#:~:text=placeholder%20for%20the%20credential) | [1Password on eligible plans][product4-151] | [Secret references][osec-152] | [Optional isolated login copy][hcre-153] |
 | Set sandbox scope per agent or session | ✗ | ✗ | ✗ | ✗ | ✗ | [Session, agent or shared][ocu-154] | ? |
 | Self-managed container tool policy | N/A | N/A | N/A | N/A | N/A | [Sandbox tool policy][tools-155] | [Docker skips dangerous-command checks][hp-127] |
 | Group approval rights | ? | ? | [Requester only][ga-156] | ? | ? | [WhatsApp approver and sender rules][wa-157] | ? |
 | Agent context | [Learns from chats][product0-94] | [Personalized via Google Workspace][ip-158] | [Shared browser sessions][gf-159] | [Claude memory][da-96] | [ChatGPT memory][product4-97] | [Separate workspaces][multi-160] | [Named agent memory][product6-161] |
 | Email sending rules | [Approval prompt][product0-128] | ? | [After Auto Review][ga-162] | [Approval for connected accounts][da-163] | [Dot address replies to owner and included recipients][product4-164] | ? | ? |
+
+| **Deployment and configuration guides** | **OpenClaw** | **Hermes Agent** |
+| --- | --- | --- |
+| Install without Docker | [Installer script](https://docs.openclaw.ai/install#:~:text=Recommended%3A%20installer%20script), [npm](https://docs.openclaw.ai/install#:~:text=npm%20install%20%2Dg%20openclaw), [pnpm](https://docs.openclaw.ai/install#:~:text=pnpm%20add%20%2Dg), [source build](https://docs.openclaw.ai/install#:~:text=Git%20installs) | [Desktop and server installers](https://hermesagent.com/docs/getting-started/installation), [platform support tiers](https://hermesagent.com/docs/getting-started/platform-support) |
+| Desktop and OS options | [macOS and Windows apps](https://docs.openclaw.ai/install#:~:text=Both%20native%20desktop%20apps), [Linux and WSL2](https://docs.openclaw.ai/install#:~:text=macOS%20%2F%20Linux%20%2F%20WSL2) | [macOS and Linux](https://hermesagent.com/docs/getting-started/platform-support), [Windows](https://hermesagent.com/docs/user-guide/windows-native), [WSL2](https://hermesagent.com/docs/user-guide/windows-wsl-quickstart) |
+| Start on boot or login | [LaunchAgent, systemd or Windows Scheduled Task](https://docs.openclaw.ai/install#:~:text=systemd%20user%20service) | [LaunchAgent, systemd, Windows Scheduled Task or s6](https://hermesagent.com/docs/user-guide/multi-profile-gateways#:~:text=per%2Dplatform%20supervisor%20entry) |
+| Containers and orchestration | [Docker][doc-8], [Podman](https://docs.openclaw.ai/install/podman), [Kubernetes](https://docs.openclaw.ai/install/kubernetes), [Docker VM runtime](https://docs.openclaw.ai/install/docker-vm-runtime) | [Docker](https://hermesagent.com/docs/user-guide/docker) · [replace image to update](https://hermesagent.com/docs/getting-started/platform-support#:~:text=Updating%20is%20done%20by%20running%20a%20new%20image) |
+| Declarative deployment and provisioning | [Nix](https://docs.openclaw.ai/install/nix), [Ansible](https://docs.openclaw.ai/install/ansible) | [Nix / NixOS](https://hermesagent.com/docs/getting-started/nix-setup) ([Tier 2](https://hermesagent.com/docs/getting-started/platform-support#:~:text=Nix%20owns%20runtime%20installation)) |
+| Cloud servers and virtual machines | [Azure](https://docs.openclaw.ai/install/azure), [DigitalOcean](https://docs.openclaw.ai/install/digitalocean), [GCP](https://docs.openclaw.ai/install/gcp), [Hetzner](https://docs.openclaw.ai/install/hetzner), [Oracle Cloud](https://docs.openclaw.ai/install/oracle), [Hostinger](https://docs.openclaw.ai/install/hostinger), [AWS EC2 or Lightsail](https://docs.openclaw.ai/vps#:~:text=EC2%20%2F%20Lightsail), [macOS VMs](https://docs.openclaw.ai/install/macos-vm) | [VPS or GPU cluster](https://hermesagent.com/docs#:~:text=a%20GPU%20cluster) · [Linux requirements](https://hermesagent.com/docs/getting-started/platform-support#:~:text=We%20test%20on%20the%20latest%20Ubuntu) |
+| Hosted app platforms | [Fly.io](https://docs.openclaw.ai/install/fly), [Northflank](https://docs.openclaw.ai/install/northflank), [Railway](https://docs.openclaw.ai/install/railway), [Render](https://docs.openclaw.ai/install/render), [Cloudflare Containers (experimental)](https://docs.openclaw.ai/install/cloudflare) | [Hermes Cloud](https://hermesagent.com/cloud#:~:text=dedicated%20cloud%20instance) |
+| Other cloud environments | [Boat](https://docs.openclaw.ai/install/boat), [Daytona](https://docs.openclaw.ai/install/daytona), [exe.dev](https://docs.openclaw.ai/install/exe-dev), [Upstash Box](https://docs.openclaw.ai/install/upstash) | [Daytona and Modal](https://hermesagent.com/docs#:~:text=serverless%20infrastructure) |
+| Additional device guides | [Raspberry Pi](https://docs.openclaw.ai/install/raspberry-pi) | [Android / Termux](https://hermesagent.com/docs/getting-started/termux) ([prerelease](https://hermesagent.com/docs/getting-started/platform-support#:~:text=Prerelease%20package)) |
+| Who maintains the server? | [Hostinger managed vs VPS](https://docs.openclaw.ai/install/hostinger#:~:text=Hostinger%20handles%20infrastructure), [Elestio managed service](https://elest.io/open-source/openclaw#:~:text=fully%20managed%20instance) | [Nous-hosted instance](https://hermesagent.com/cloud#:~:text=own%20hosted%20Hermes%20Agent) or [user-managed installation](https://hermesagent.com/docs/getting-started/installation) |
+| Model fallback | [Ordered fallback models](https://docs.openclaw.ai/concepts/model-failover#:~:text=Model%20fallback%20to%20the%20next%20model) | [Primary and auxiliary fallback](https://hermesagent.com/docs/user-guide/features/fallback-providers#:~:text=Primary%20model%20fallback) |
 
 [mu-1]: https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse#:~:text=dedicated%20computer%20in%20the%20cloud
 [it-2]: https://instinct.com/terms#:~:text=provided%20by%20Spear%20Street
@@ -49,8 +66,6 @@
 [doc-8]: https://docs.openclaw.ai/install/docker#:~:text=Docker%20is%20optional
 [product6-9]: https://hermesagent.com/docs#:~:text=a%20%245%20VPS
 [gs-10]: https://docs.grok.com/grok-bot/settings-and-notifications#:~:text=no%20model%20picker
-[models-11]: https://docs.openclaw.ai/concepts/model-providers#:~:text=configuring%20providers
-[product6-12]: https://hermesagent.com/docs#:~:text=or%20any%20endpoint
 [router-13]: https://docs.openclaw.ai/providers/openrouter#:~:text=OpenRouter%20routes%20requests
 [product6-14]: https://hermesagent.com/docs#:~:text=OpenRouter
 [da-15]: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#:~:text=choose%20a%20model
@@ -61,14 +76,11 @@
 [gf-20]: https://docs.grok.com/grok-bot/faq#:~:text=Use%20the%20Grok%20Bot%20desktop%20app
 [da-21]: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#:~:text=app%20for%20iPhone%2C%20Android%2C%20or%20Mac
 [product4-22]: https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#:~:text=Texting%20is%20available%20in%20beta
-[occh-23]: https://docs.openclaw.ai/gateway/config-channels#:~:text=DM%20and%20group%20access
-[product6-24]: https://hermesagent.com/docs#:~:text=platforms%20from%20one%20gateway
 [product0-25]: https://muse.ai/#:~:text=directly%20in%20WhatsApp
 [is-26]: https://instinct.com/status#:~:text=WhatsApp
 [occh-27]: https://docs.openclaw.ai/gateway/config-channels#:~:text=Telegram%2C%20WhatsApp
 [product6-28]: https://hermesagent.com/docs#:~:text=Slack%2C%20WhatsApp
 [wa-29]: https://docs.openclaw.ai/channels/whatsapp#:~:text=Group%20membership%20allowlist
-[hw-30]: https://hermesagent.com/docs/reference/environment-variables#:~:text=WHATSAPP_GROUP_POLICY
 [product1-31]: https://instinct.com/#:~:text=Telegram%20and%20RCS
 [occh-32]: https://docs.openclaw.ai/gateway/config-channels#:~:text=Telegram%20ships%20inside
 [product6-33]: https://hermesagent.com/docs#:~:text=Telegram%2C%20Discord
@@ -123,7 +135,6 @@
 [cron-82]: https://docs.openclaw.ai/automation/cron-jobs#:~:text=built%2Din%20scheduler
 [hct-83]: https://hermesagent.com/docs/user-guide/features/cron#:~:text=natural%20language%20or%20cron
 [gr-84]: https://docs.grok.com/grok-bot/routine-triggers#:~:text=Another%20service%20sends%20a%20request
-[oche-85]: https://docs.openclaw.ai/automation/hooks#:~:text=through%20an%20HTTP%20request
 [hmcp-86]: https://hermesagent.com/docs/user-guide/messaging/webhooks#:~:text=webhook%20adapter%20runs
 [product0-87]: https://muse.ai/#:~:text=coming%20back%20with%20ideas
 [product1-88]: https://instinct.com/#:~:text=flight%20has%20been%20delayed
@@ -188,7 +199,6 @@
 [mu-147]: https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse#:~:text=responsible%20for%20credential%20storage
 [ip-148]: https://instinct.com/privacy-policy#:~:text=provide%20login%20credentials
 [ga-149]: https://docs.grok.com/grok-bot/approvals-security-and-privacy#:~:text=values%20from%20Secure%20Forms
-[ds-150]: https://claude.com/resources/articles/claude-duet-safety-privacy-and-security#:~:text=placeholder%20for%20the%20credential
 [product4-151]: https://help.openai.com/en/articles/20001530-getting-started-with-your-dot#:~:text=offers%201Password
 [osec-152]: https://docs.openclaw.ai/start/why-openclaw/secrets#:~:text=takes%20a%20SecretRef
 [hcre-153]: https://hermesagent.com/docs/user-guide/profiles#:~:text=isolated%2Dauth
