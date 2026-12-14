@@ -6,17 +6,19 @@ Listen to [The OpenClaw Podcast](https://pocketcasts.com/podcast/the-openclaw-po
 
 ## A task or a responsibility?
 
-**“Reconcile this month's invoices” is a task. “Keep tabs on unpaid invoices and flag exceptions before I have to ask” is a responsibility.** A task can take hours and run after you close your laptop: [ChatGPT Work](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) and [Claude Cowork](https://claude.com/product/cowork) already do that. [ChatGPT scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) can also react to supported app events, and [Cowork can run on a schedule](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork).
+**“Reconcile this month's invoices” is a task. “Keep tabs on unpaid invoices and flag exceptions before I have to ask” is a responsibility.** A task can take hours and run after you close your laptop: [ChatGPT Work](https://openai.com/index/chatgpt-for-your-most-ambitious-work/) and [Claude Cowork](https://claude.com/product/cowork) already do that. [ChatGPT scheduled tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) can also react to supported app events, and [Cowork can run on a schedule](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork). If plain chat answers your questions, or one of those features covers the job, stop there.
 
 ## Ready-made agents
 
-**Always-on is about who has to notice, not how long the work takes.** You give the assistant a standing responsibility. It checks what changed, carries context forward, and comes to you when something needs your judgment. Ready-made assistants such as [Muse](https://muse.ai/), [Instinct](https://instinct.com/), [Grok Bot](https://docs.grok.com/grok-bot/overview), [Claude Duet](https://claude.com/resources/articles/claude-duet) and [ChatGPT Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) can do this.
+**Always-on is about who has to notice, not how long the work takes.** You give the assistant a standing responsibility. It checks what changed, carries context forward, and comes to you when something needs your judgment. Ready-made assistants such as [Muse](https://muse.ai/), [Instinct](https://instinct.com/), [Grok Bot](https://docs.grok.com/grok-bot/overview), [Claude Duet](https://claude.com/resources/articles/claude-duet) and [ChatGPT Dots](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) can do this. Try the one that already works with your apps, and see whether it catches what you'd want caught.
 
-**We recommend OpenClaw for this group.** We can build a workflow for one business, share it with the next, and help each other set it up. See [how the agents differ](AGENTS-COMPARED.md).
+If the reasons below are not real unlocks for you or your business, seriously, stick with something simple like Muse or GrokBot. It's not worth it.
+
+[See how the agents differ](AGENTS-COMPARED.md).
 
 ## Why OpenClaw?
 
-**Ready-made assistants are products you use. OpenClaw is one you can change.** Here's what that means for a small business.
+**Ready-made assistants are products you use. OpenClaw is one you can change.** For us, that makes it the most powerful option. You can choose the AI for each job, decide which tools each agent can use, and build a missing feature yourself. If Muse already does everything you need, use Muse.
 
 - **You're not tied to one AI company.** Bring your existing AI subscriptions or choose [which AI to use](https://docs.openclaw.ai/concepts/model-providers). [OpenRouter](https://docs.openclaw.ai/providers/openrouter) lets you switch between models from different companies with one account instead of signing up with each one.
   - **Pay top dollar only where it matters.** Use a cheap model for hundreds of routine emails and the strongest one only for the few messy requests. You can [pick the model for each job](https://docs.openclaw.ai/automation/cron-jobs/payloads#param-model).
